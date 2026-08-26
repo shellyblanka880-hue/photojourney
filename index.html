@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>PhotoJourney</title>
+
+    <link
+    rel="stylesheet"
+    href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     Welcome screen
+===================================================== -->
+
+<div
+id="welcomeScreen"
+class="screen">
+
+
+    <img
+    src="images/cover.jfif"
+    class="coverImage"
+    alt="PhotoJourney cover">
+
+
+    <h1>Hello</h1>
+
+
+    <div class="buttons">
+
+
+        <button id="viewerButton">
+            Viewer
+        </button>
+
+
+        <button id="editorButton">
+            Editor
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+     Viewer screen
+===================================================== -->
+
+<div
+id="viewerScreen"
+class="screen hidden">
+
+
+    <h2>
+        Welcome Viewer
+    </h2>
+
+
+    <p>
+        Enter your name (optional):
+    </p>
+
+
+    <input
+    id="viewerName"
+    type="text"
+    placeholder="Your name">
+
+
+    <button id="viewerContinue">
+        Continue
+    </button>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+     Editor login screen
+===================================================== -->
+
+<div
+id="editorScreen"
+class="screen hidden">
+
+
+    <h2>
+        Editor Login
+    </h2>
+
+
+    <p>Email:</p>
+
+
+    <input
+    id="editorEmail"
+    type="email"
+    placeholder="Email">
+
+
+    <p>Password:</p>
+
+
+    <input
+    id="editorPassword"
+    type="password"
+    placeholder="Password">
+
+
+    <button id="editorLogin">
+        Login
+    </button>
+
+
+    <p id="editorMessage"></p>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+     Tuscany days screen
+===================================================== -->
+
+<div
+id="daysScreen"
+class="screen hidden">
+
+
+    <h1>
+        Tuscany
+    </h1>
+
+
+    <div class="daysGrid">
+
+
+        <!-- Day 1 -->
+
+        <div class="dayCard">
+
+            <h3>
+                Day 1 - 27/8
+            </h3>
+
+            <div
+            class="dayImage dayButton"
+            data-day="day1">
+            </div>
+
+        </div>
+
+
+
+        <!-- Day 2 -->
+
+        <div class="dayCard">
+
+            <h3>
+                Day 2 - 28/8
+            </h3>
+
+            <div
+            class="dayImage dayButton"
+            data-day="day2">
+            </div>
+
+        </div>
+
+
+
+        <!-- Day 3 -->
+
+        <div class="dayCard">
+
+            <h3>
+                Day 3 - 29/8
+            </h3>
+
+            <div
+            class="dayImage dayButton"
+            data-day="day3">
+            </div>
+
+        </div>
+
+
+
+        <!-- Day 4 -->
+
+        <div class="dayCard">
+
+            <h3>
+                Day 4 - 30/8
+            </h3>
+
+            <div
+            class="dayImage dayButton"
+            data-day="day4">
+            </div>
+
+        </div>
+
+
+
+        <!-- Day 5 -->
+
+        <div class="dayCard">
+
+            <h3>
+                Day 5 - 31/8
+            </h3>
+
+            <div
+            class="dayImage dayButton"
+            data-day="day5">
+            </div>
+
+        </div>
+
+
+
+        <!-- Day 6 -->
+
+        <div class="dayCard">
+
+            <h3>
+                Day 6 - 1/9
+            </h3>
+
+            <div
+            class="dayImage dayButton"
+            data-day="day6">
+            </div>
+
+        </div>
+
+
+
+        <!-- Day 7 -->
+
+        <div class="dayCard">
+
+            <h3>
+                Day 7 - 2/9
+            </h3>
+
+            <div
+            class="dayImage dayButton"
+            data-day="day7">
+            </div>
+
+        </div>
+
+
+
+        <!-- Day 8 -->
+
+        <div class="dayCard">
+
+            <h3>
+                Day 8 - 3/9
+            </h3>
+
+            <div
+            class="dayImage dayButton"
+            data-day="day8">
+            </div>
+
+        </div>
+
+
+
+        <!-- Day 9 -->
+
+        <div class="dayCard">
+
+            <h3>
+                Day 9 - 4/9
+            </h3>
+
+            <div
+            class="dayImage dayButton"
+            data-day="day9">
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+     Day gallery screen
+===================================================== -->
+
+<div
+id="dayScreen"
+class="screen hidden">
+
+
+    <h1 id="dayTitle">
+        Day
+    </h1>
+
+
+    <!-- Visible only for editors -->
+
+    <button
+    id="addPhotoButton"
+    class="addButton">
+
+        +
+
+    </button>
+
+
+    <!--
+        No capture="environment".
+        This allows the user to choose an existing
+        image from the phone gallery.
+    -->
+
+    <input
+    id="photoInput"
+    type="file"
+    accept="image/*"
+    hidden>
+
+
+    <div
+    id="gallery"
+    class="photoGrid">
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+     Full photo screen
+===================================================== -->
+
+<div
+id="photoScreen"
+class="screen hidden">
+
+
+    <h1>
+        Photo
+    </h1>
+
+
+    <img
+    id="fullPhoto"
+    class="fullPhoto"
+    src=""
+    alt="Selected trip photo">
+
+
+    <h2 id="photoLocation">
+        📍 Location
+    </h2>
+
+
+    <!-- =================================================
+         Editor photo controls
+         Hidden for viewers
+    ================================================== -->
+
+    <div
+    id="editorPhotoActions"
+    class="hidden">
+
+
+        <button id="setCoverButton">
+
+            Set as day cover
+
+        </button>
+
+
+        <button id="deletePhotoButton">
+
+            Delete photo
+
+        </button>
+
+
+    </div>
+
+
+
+    <!-- =================================================
+         Comments
+    ================================================== -->
+
+    <div class="comments">
+
+
+        <h2>
+            💬 Comments
+        </h2>
+
+
+        <div id="commentsList">
+
+        </div>
+
+
+        <input
+        id="commentInput"
+        type="text"
+        placeholder="Write a comment">
+
+
+        <button id="sendComment">
+            Send
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+     Navigation buttons
+===================================================== -->
+
+<button
+id="backButton"
+class="iconButton">
+
+    ←
+
+</button>
+
+
+<button
+id="musicButton"
+class="iconButton">
+
+    🔊
+
+</button>
+
+
+
+
+
+<!-- =====================================================
+     Background music
+===================================================== -->
+
+<audio
+id="backgroundMusic"
+loop>
+
+
+    <source
+    src="sounds/miromaxmusic-music-promotion-no-copyright-513944.mp3"
+    type="audio/mpeg">
+
+
+</audio>
+
+
+
+
+
+<!-- =====================================================
+     JavaScript
+===================================================== -->
+
+<script
+type="module"
+src="./app.js">
+</script>
+
+
+</body>
+
+</html>
+

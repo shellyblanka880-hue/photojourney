@@ -1,0 +1,1087 @@
+/* =====================================================
+   General page
+===================================================== */
+
+html,
+body {
+
+    margin: 0;
+
+    min-height: 100%;
+
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    background-image: url("images/background.jfif");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    text-align: center;
+
+    font-family: "Brush Script MT", cursive;
+
+}
+
+
+
+/* =====================================================
+   All screens
+===================================================== */
+
+.screen {
+
+    min-height: 100vh;
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/* Hide screens */
+
+.hidden {
+
+    display: none !important;
+
+}
+
+
+
+/* =====================================================
+   General titles
+===================================================== */
+
+h1 {
+
+    font-size: 55px;
+
+    margin: 20px;
+
+}
+
+
+h2 {
+
+    font-size: 35px;
+
+}
+
+
+
+/* =====================================================
+   Welcome image
+===================================================== */
+
+.coverImage {
+
+    width: 82vw;
+
+    max-width: 430px;
+
+    border-radius: 25px;
+
+}
+
+
+
+/* =====================================================
+   General buttons
+===================================================== */
+
+.buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+}
+
+
+button {
+
+    padding: 14px 32px;
+
+    font-size: 27px;
+
+    font-family: "Brush Script MT", cursive;
+
+    background-color: white;
+
+    border: none;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    touch-action: manipulation;
+
+}
+
+
+button:hover {
+
+    transform: scale(1.05);
+
+}
+
+
+button:disabled {
+
+    cursor: default;
+
+    opacity: 0.6;
+
+    transform: none;
+
+}
+
+
+
+/* =====================================================
+   General inputs
+===================================================== */
+
+input {
+
+    padding: 12px;
+
+    font-size: 18px;
+
+    border-radius: 15px;
+
+    border: none;
+
+    text-align: center;
+
+    margin: 15px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/* =====================================================
+   Bottom navigation buttons
+===================================================== */
+
+.iconButton {
+
+    position: fixed !important;
+
+    bottom: 20px;
+
+    width: 60px;
+
+    height: 60px;
+
+    border-radius: 50%;
+
+    font-size: 32px;
+
+    background-color: white;
+
+    padding: 0;
+
+    z-index: 99999 !important;
+
+    pointer-events: auto !important;
+
+    touch-action: manipulation;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.iconButton:hover {
+
+    transform: scale(1.05);
+
+}
+
+
+.iconButton:active {
+
+    transform: scale(0.95);
+
+}
+
+
+#backButton {
+
+    left: 20px;
+
+}
+
+
+#musicButton {
+
+    right: 20px;
+
+}
+
+
+
+/* =====================================================
+   Welcome screen
+===================================================== */
+
+#welcomeScreen h1 {
+
+    font-size: 105px;
+
+    margin: 40px 20px;
+
+}
+
+
+#welcomeScreen button {
+
+    font-size: 40px;
+
+    padding: 20px 48px;
+
+    border-radius: 26px;
+
+}
+
+
+
+/* =====================================================
+   Viewer and Editor login screens
+===================================================== */
+
+#viewerScreen,
+#editorScreen {
+
+    justify-content: flex-start;
+
+    padding-top: 60px;
+
+}
+
+
+#viewerScreen h2,
+#editorScreen h2 {
+
+    font-size: 68px;
+
+    margin: 20px;
+
+}
+
+
+#viewerScreen p,
+#editorScreen p {
+
+    font-size: 35px;
+
+    margin: 12px;
+
+}
+
+
+#viewerScreen input,
+#editorScreen input {
+
+    font-size: 28px;
+
+    padding: 18px;
+
+    width: 75%;
+
+    max-width: 420px;
+
+    border-radius: 20px;
+
+}
+
+
+#viewerScreen button,
+#editorScreen button {
+
+    font-size: 40px;
+
+    padding: 18px 52px;
+
+    margin-top: 15px;
+
+    border-radius: 26px;
+
+}
+
+
+
+/* =====================================================
+   Tuscany screen
+===================================================== */
+
+#daysScreen {
+
+    min-height: 100vh;
+
+    width: 100%;
+
+    background-image: url("images/tuscany-background.jfif");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    overflow-y: auto;
+
+}
+
+
+#daysScreen h1 {
+
+    font-size: 70px;
+
+    margin: 25px;
+
+}
+
+
+.daysGrid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 35px;
+
+    width: 90%;
+
+    max-width: 550px;
+
+    margin-top: 20px;
+
+    padding-bottom: 110px;
+
+}
+
+
+.dayCard {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+
+.dayCard h3 {
+
+    font-size: 26px;
+
+    color: white;
+
+    text-shadow: 2px 2px 5px black;
+
+    margin-bottom: 12px;
+
+}
+
+
+
+/* =====================================================
+   Day cover squares
+===================================================== */
+
+.dayImage {
+
+    width: 155px;
+
+    height: 155px;
+
+    background-color: white;
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    border-radius: 22px;
+
+    cursor: pointer;
+
+    box-shadow:
+    0 4px 14px rgba(0, 0, 0, 0.30);
+
+    transition:
+    transform 0.2s ease;
+
+}
+
+
+.dayImage:hover {
+
+    transform: scale(1.04);
+
+}
+
+
+
+/* =====================================================
+   Day screen
+===================================================== */
+
+#dayScreen {
+
+    min-height: 100vh;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    padding-top: 20px;
+
+    overflow-y: auto;
+
+}
+
+
+#dayScreen h1 {
+
+    font-size: 52px;
+
+    margin: 10px;
+
+}
+
+
+
+/* =====================================================
+   Different background for each day
+===================================================== */
+
+#dayScreen[data-day="day1"] {
+
+    background-image: url("images/green.jfif");
+
+}
+
+
+#dayScreen[data-day="day2"] {
+
+    background-image: url("images/blue.jfif");
+
+}
+
+
+#dayScreen[data-day="day3"] {
+
+    background-image: url("images/pink.jfif");
+
+}
+
+
+#dayScreen[data-day="day4"] {
+
+    background-image: url("images/orange.jfif");
+
+}
+
+
+#dayScreen[data-day="day5"] {
+
+    background-image: url("images/purple.jfif");
+
+}
+
+
+#dayScreen[data-day="day6"] {
+
+    background-image: url("images/blue.jfif");
+
+}
+
+
+#dayScreen[data-day="day7"] {
+
+    background-image: url("images/green.jfif");
+
+}
+
+
+#dayScreen[data-day="day8"] {
+
+    background-image: url("images/pink.jfif");
+
+}
+
+
+#dayScreen[data-day="day9"] {
+
+    background-image: url("images/purple.jfif");
+
+}
+
+
+
+/* =====================================================
+   Add photo button
+===================================================== */
+
+.addButton {
+
+    position: fixed;
+
+    top: 25px;
+
+    right: 25px;
+
+    width: 62px;
+
+    height: 62px;
+
+    border-radius: 50%;
+
+    font-size: 40px;
+
+    padding: 0;
+
+    z-index: 500;
+
+}
+
+
+
+/* =====================================================
+   Photo gallery
+===================================================== */
+
+.photoGrid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 140px);
+
+    gap: 25px;
+
+    width: 90%;
+
+    max-width: 900px;
+
+    justify-content: center;
+
+    margin-top: 25px;
+
+    padding-bottom: 120px;
+
+}
+
+
+.photoCard {
+
+    background-color: rgba(255, 255, 255, 0.40);
+
+    border: 2px solid rgba(255, 255, 255, 0.85);
+
+    border-radius: 20px;
+
+    padding: 9px;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+
+}
+
+
+.photoCard:hover {
+
+    transform: scale(1.03);
+
+}
+
+
+.photoPlaceholder {
+
+    width: 118px;
+
+    height: 88px;
+
+    border-radius: 12px;
+
+    object-fit: cover;
+
+    display: block;
+
+    margin: 0 auto;
+
+}
+
+
+.photoCard p {
+
+    font-size: 17px;
+
+    margin: 7px 3px;
+
+    word-break: break-word;
+
+}
+
+
+.photoCard span {
+
+    font-size: 18px;
+
+}
+
+
+
+/* =====================================================
+   Full photo screen
+===================================================== */
+
+#photoScreen {
+
+    min-height: 100vh;
+
+    width: 100%;
+
+    background-color: white;
+
+    justify-content: flex-start;
+
+    padding-top: 30px;
+
+    overflow-y: auto;
+
+    padding-bottom: 100px;
+
+}
+
+
+#photoScreen h1 {
+
+    font-size: 55px;
+
+}
+
+
+.fullPhoto {
+
+    width: 90%;
+
+    max-width: 600px;
+
+    max-height: 65vh;
+
+    object-fit: contain;
+
+    border-radius: 25px;
+
+    margin-top: 20px;
+
+}
+
+
+#photoLocation {
+
+    font-size: 32px;
+
+    margin: 20px;
+
+}
+
+
+
+/* =====================================================
+   Editor photo actions
+===================================================== */
+
+#editorPhotoActions {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+
+}
+
+
+#editorPhotoActions.hidden {
+
+    display: none !important;
+
+}
+
+
+#setCoverButton {
+
+    padding: 14px 30px;
+
+    font-size: 26px;
+
+    border-radius: 22px;
+
+}
+
+
+#deletePhotoButton {
+
+    padding: 14px 30px;
+
+    font-size: 26px;
+
+    border-radius: 22px;
+
+}
+
+
+
+/* =====================================================
+   Comments
+===================================================== */
+
+.comments {
+
+    width: 90%;
+
+    max-width: 500px;
+
+    background-color: rgba(240, 240, 240, 0.9);
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    margin-bottom: 120px;
+
+    box-sizing: border-box;
+
+}
+
+
+.comments h2 {
+
+    font-size: 35px;
+
+}
+
+
+#commentsList {
+
+    text-align: left;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 18px;
+
+    width: 100%;
+
+}
+
+
+#commentsList p {
+
+    background-color: white;
+
+    border-radius: 12px;
+
+    padding: 10px;
+
+    margin: 8px 0;
+
+    word-break: break-word;
+
+}
+
+
+#commentInput {
+
+    width: 80%;
+
+    max-width: 400px;
+
+    font-size: 20px;
+
+}
+
+
+#sendComment {
+
+    font-size: 25px;
+
+}
+
+
+
+/* =====================================================
+   Tablet / smaller screens
+===================================================== */
+
+@media (max-width: 700px) {
+
+    #welcomeScreen h1 {
+
+        font-size: 90px;
+
+    }
+
+
+    #viewerScreen h2,
+    #editorScreen h2 {
+
+        font-size: 58px;
+
+    }
+
+
+    .photoGrid {
+
+        grid-template-columns:
+        repeat(2, 140px);
+
+        gap: 18px;
+
+    }
+
+}
+
+
+
+/* =====================================================
+   Small phones
+===================================================== */
+
+@media (max-width: 380px) {
+
+    #welcomeScreen h1 {
+
+        font-size: 78px;
+
+        margin: 25px 10px;
+
+    }
+
+
+    #welcomeScreen button {
+
+        font-size: 32px;
+
+        padding: 15px 30px;
+
+    }
+
+
+    .buttons {
+
+        gap: 15px;
+
+    }
+
+
+    #viewerScreen h2,
+    #editorScreen h2 {
+
+        font-size: 48px;
+
+    }
+
+
+    #viewerScreen p,
+    #editorScreen p {
+
+        font-size: 28px;
+
+    }
+
+
+    #viewerScreen button,
+    #editorScreen button {
+
+        font-size: 32px;
+
+    }
+
+
+    .daysGrid {
+
+        gap: 20px;
+
+    }
+
+
+    .dayImage {
+
+        width: 125px;
+
+        height: 125px;
+
+    }
+
+
+    .dayCard h3 {
+
+        font-size: 22px;
+
+    }
+
+
+    .photoGrid {
+
+        grid-template-columns:
+        repeat(2, 120px);
+
+        gap: 12px;
+
+    }
+
+
+    .photoPlaceholder {
+
+        width: 100px;
+
+        height: 78px;
+
+    }
+
+
+    .photoCard {
+
+        width: 120px;
+
+    }
+
+
+    .iconButton {
+
+        width: 58px;
+
+        height: 58px;
+
+        bottom: 15px;
+
+    }
+
+
+    #backButton {
+
+        left: 15px;
+
+    }
+
+
+    #musicButton {
+
+        right: 15px;
+
+    }
+
+}
+/* =====================================================
+   FINAL FIX - Back and music buttons
+===================================================== */
+
+#backButton,
+#musicButton {
+
+    position: fixed !important;
+
+    bottom: 20px !important;
+
+    width: 60px !important;
+
+    height: 60px !important;
+
+    padding: 0 !important;
+
+    margin: 0 !important;
+
+    border: none !important;
+
+    border-radius: 50% !important;
+
+    background: white !important;
+
+    font-size: 32px !important;
+
+    z-index: 2147483647 !important;
+
+    pointer-events: auto !important;
+
+    touch-action: auto !important;
+
+    transform: none !important;
+
+    transition: none !important;
+
+    cursor: pointer !important;
+
+}
+
+
+#backButton {
+
+    left: 20px !important;
+
+}
+
+
+#musicButton {
+
+    right: 20px !important;
+
+}
+
+
+#backButton:hover,
+#backButton:active,
+#musicButton:hover,
+#musicButton:active {
+
+    transform: none !important;
+
+}
